@@ -1,0 +1,26 @@
+{
+  "schedules": [
+    {
+      "id": "1",
+      "subject": "Algoritma & Pemrograman",
+      "lecturer": "Dr. Ahmad Budiman",
+      "day": "Monday",
+      "date": "2026-01-12",
+      "startTime": "08:00",
+      "endTime": "10:00",
+      "room": "Lab Komputer 1",
+      "description": "Pengenalan dasar algoritma dan struktur data"
+    },
+    {
+      "id": "2",
+      "subject": "Basis Data",
+      "lecturer": "Prof. Siti Nurhaliza",
+      "day": "Tuesday",
+      "date": "2026-01-13",
+      "startTime": "13:00",
+      "endTime": "15:00",
+      "room": "Ruang 304",
+      "description": "Database design dan SQL fundamentals"
+    }
+  ]
+}
